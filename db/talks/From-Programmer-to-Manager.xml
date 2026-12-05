@@ -1,0 +1,10 @@
+﻿<Talk>
+  <Id>From-Programmer-to-Manager</Id>
+  <SpeakerIds>
+    <SpeakerId>Dmitry-Ivanov</SpeakerId>
+  </SpeakerIds>
+  <Title>Из программиста в рукля программистов (которые пишут софт для программистов)</Title>
+  <Description>Раньше мне казалось, что если разогнать всех менеджеров, то программисты-работяги отлично сделают продукт без них. Ну, ладно, я был техлидом, но по факту работал руками. Я давно стал менеджером и знаете что? Мое мнение не поменялось — можно жить и без этих дармоедов. Но есть пара нюансов. Вот о них и расскажу.</Description>
+  <SlidesUrl>https://github.com/DotNetRu/AuditBlobs/blob/master/slides/From-Programmer-to-Manager.pdf</SlidesUrl>
+  <VideoUrl>https://www.youtube.com/watch?v=zD0iymrp75w</VideoUrl>
+</Talk>
