@@ -1,0 +1,22 @@
+﻿<Meetup>
+  <Id>SpbDotNet-120</Id>
+  <Name>Встреча SpbDotNet №120</Name>
+  <CommunityId>SpbDotNet</CommunityId>
+  <FriendIds>
+    <FriendId>Yandex</FriendId>
+    <FriendId>DotNext</FriendId>
+  </FriendIds>
+  <VenueId>Spb-Yandex</VenueId>
+  <Sessions>
+    <Session>
+      <TalkId>How-to-Close-SDLC-Using-Agent</TalkId>
+      <StartTime>2026-08-20T16:00:00Z</StartTime>
+      <EndTime>2026-08-20T17:00:00Z</EndTime>
+    </Session>
+    <Session>
+      <TalkId>From-Programmer-to-Manager</TalkId>
+      <StartTime>2026-08-20T17:30:00Z</StartTime>
+      <EndTime>2026-08-20T18:30:00Z</EndTime>
+    </Session>
+  </Sessions>
+</Meetup>
