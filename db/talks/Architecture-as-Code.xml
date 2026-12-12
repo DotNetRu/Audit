@@ -1,0 +1,15 @@
+﻿<Talk>
+  <Id>Architecture-as-Code</Id>
+  <SpeakerIds>
+    <SpeakerId>Ruslan-Safin</SpeakerId>
+  </SpeakerIds>
+  <Title>Автоматизация работы с архитектурой as Code</Title>
+  <Description>Продолжение и развитие докладов Руслана про покрытие архитектуры тестами, автогенерацию архитектуры и других. Первый доклад вышел почти 3 года назад, тогда же начал развиваться опенсорс-репозиторий, с тех пор уже много всего обновилось и выросло — об этом и будет рассказ.
+
+Часть материалов предыдущих докладов:
+- https://habr.com/ru/articles/800205/
+- https://habr.com/ru/articles/894766/</Description>
+  <CodeUrl>https://github.com/Byndyusoft/aact</CodeUrl>
+  <SlidesUrl>https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Architecture-as-Code.pdf</SlidesUrl>
+  <VideoUrl>https://www.youtube.com/watch?v=GtV9-ZiDl_E</VideoUrl>
+</Talk>

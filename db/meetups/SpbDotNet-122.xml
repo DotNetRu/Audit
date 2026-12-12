@@ -1,0 +1,21 @@
+﻿<Meetup>
+  <Id>SpbDotNet-122</Id>
+  <Name>Встреча SpbDotNet №122</Name>
+  <CommunityId>SpbDotNet</CommunityId>
+  <FriendIds>
+    <FriendId>Tinkoff</FriendId>
+  </FriendIds>
+  <VenueId>Spb-TBank</VenueId>
+  <Sessions>
+    <Session>
+      <TalkId>Architecture-as-Code</TalkId>
+      <StartTime>2026-11-23T16:00:00Z</StartTime>
+      <EndTime>2026-11-23T17:00:00Z</EndTime>
+    </Session>
+    <Session>
+      <TalkId>Async-to-Runtime</TalkId>
+      <StartTime>2026-11-23T17:30:00Z</StartTime>
+      <EndTime>2026-11-23T18:30:00Z</EndTime>
+    </Session>
+  </Sessions>
+</Meetup>
