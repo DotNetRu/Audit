@@ -1,0 +1,21 @@
+﻿<Meetup>
+  <Id>SpbDotNet-123</Id>
+  <Name>Встреча SpbDotNet №123</Name>
+  <CommunityId>SpbDotNet</CommunityId>
+  <FriendIds>
+    <FriendId>ITMO</FriendId>
+  </FriendIds>
+  <VenueId>Spb-Itmo2304</VenueId>
+  <Sessions>
+    <Session>
+      <TalkId>AI-is-confident-but-I-am-Not</TalkId>
+      <StartTime>2026-12-10T16:00:00Z</StartTime>
+      <EndTime>2026-12-10T17:00:00Z</EndTime>
+    </Session>
+    <Session>
+      <TalkId>Vertical-Slice-Do-We-Need-It</TalkId>
+      <StartTime>2026-12-10T17:30:00Z</StartTime>
+      <EndTime>2026-12-10T18:30:00Z</EndTime>
+    </Session>
+  </Sessions>
+</Meetup>

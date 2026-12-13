@@ -1,0 +1,8 @@
+﻿<Talk>
+  <Id>Vertical-Slice-Do-We-Need-It</Id>
+  <SpeakerIds>
+    <SpeakerId>Andrey-Porozhnyakov</SpeakerId>
+  </SpeakerIds>
+  <Title>Vertical Slice Architecture в .NET. Надо ли оно нам?</Title>
+  <Description>Андрей разберёт реальный кейс перевода боевого сервиса на Vertical Slice Architecture. Раскажет о преимуществах, недостатках и подводных камнях.</Description>
+</Talk>
